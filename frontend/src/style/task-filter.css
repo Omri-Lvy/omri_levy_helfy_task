@@ -1,0 +1,47 @@
+.task-filter {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.task-filter-btn {
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 500;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.task-filter-btn:hover {
+  background: var(--color-bg);
+  border-color: var(--color-text-muted);
+}
+
+.task-filter-btn-active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.task-filter-btn-active:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .task-filter {
+    margin-bottom: var(--space-4);
+  }
+
+  .task-filter-btn {
+    flex: 1;
+    min-width: 80px;
+  }
+}
